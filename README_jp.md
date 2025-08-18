@@ -5,4 +5,4 @@
 カスタムマップ/イベント、より良いUIなどを追加する予定です。
 ## オンラインプレビュー
 ### 男女カップル:  https://www.cpfly.top
-### ゲイカップル:  https://chess.doi.us.kg
+### ゲイカップル:  https://chess.aidoi.de
