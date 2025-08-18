@@ -5,4 +5,4 @@
 可能会有自定义地图/事件，更好的UI
 ## 在线预览
 ### 男女情侣:  https://www.cpfly.top
-### gay情侣:  https://chess.doi.us.kg
+### gay情侣:  https://chess.aidoi.de
