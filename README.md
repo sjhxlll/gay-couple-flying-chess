@@ -7,4 +7,4 @@ If you have other preferences or ideas, feel free to open an issue.
 There may be custom maps/events and a better UI.
 ## Online Preview
 ### Heterosexual Couple:  https://www.cpfly.top
-### Gay Couple:  https://chess.doi.us.kg
+### Gay Couple:  https://chess.aidoi.de
